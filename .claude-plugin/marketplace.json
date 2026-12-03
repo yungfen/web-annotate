@@ -1,0 +1,5 @@
+{
+  "name": "web-annotate",
+  "owner": { "name": "yungfen" },
+  "plugins": [{ "name": "web-annotate", "source": "./" }]
+}
